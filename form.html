@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> document </title>
+</head>
+<body>
+    <form action="index.php" method="post" enctype="multipart/form-data">
+
+        <lebel for="username:"> username:</lebel> 
+
+        <input type="text" id="username:" minlength="8" maxlength="15" required >
+<br>
+        <lebel for="password:"> password:</lebel>
+
+        <input type="password" id="password:" minlength="8" maxlength="15" required>
+<br>
+        <lebel for="email"> email: </lebel>
+
+        <input type="email" id="email" placeholder="SSqquarepants@gmail.com">
+<br>
+        <label for="phone no.">phone no.</label>
+        <input type="phone" placeholder="12345-67890" pattern="[0-9]{5}-[0-9]{5}">
+<br>
+        <lebel> date of birth </lebel>
+        <input type="date">
+<br>
+        <lebel for="quantity"> quantity </lebel>
+        <input type="number" id="quantity" min="0" max="15">
+<br>
+        <lebel for="gender"> gender: </lebel>
+<br>
+
+        <lebel for="male"> male</lebel>
+        <input type="radio" id="male" value="male" name="gender">
+
+        <lebel for="female"> female</lebel>
+        <input type="radio" id="female" value="female" name="gender">
+<br>
+        <lebel for="payment"> payment: </lebel>
+        <select id="payment">
+            <option value="cash"> cash</option>
+            <option value="card">card</option>
+            <option value="online">online</option>
+            
+        </select>
+<br>
+        <label for="chech box"> check box</label>
+        <input type="checkbox" id="checkbox">
+<br>
+<lebel for="feedback">feedback:</lebel>
+ <textarea rows="5" cols="30" id="feedback"></textarea>
+ <br>
+ <lebel for="files"> files</lebel>
+ <input type="file" id="file" accept="image/png, image/jpeg">
+        
+        
+
+<br>
+        <input type="reset">
+
+        <input type="submit">
+
+    </form>
+</body>
+</html>
+
+
+ 
