@@ -1,0 +1,31 @@
+.container{
+    display: flex;
+    border: 12px solid goldenrod;
+    border-radius: 12px;
+    justify-content:space-evenly;
+    height: 80vh;
+    align-items: baseline; flex-wrap: wrap;
+}
+.box{
+     width: 200px;
+     height: 200px;
+     font-size: 9em;
+     text-align: center;
+     text-align: center ;
+     border-radius: 19px;
+}
+#box1{
+    background-color: hsl(180, 100%, 50%);
+    font-size: 5em;
+}
+#box2{
+    background-color: rgb(73, 209, 69);
+
+}
+#box3{
+    background-color: blue;
+    font-size: 5em;
+    
+}
+#box4{
+    background-color: blueviolet;}
